@@ -34,7 +34,7 @@ Abre <http://127.0.0.1:8000> y escribe como si fueras el cliente:
 ## Cómo funciona
 
 ```mermaid
-flowchart LR
+flowchart TB
     C([Cliente]) -->|mensaje| W[Webhook<br/>valida la firma de Meta]
     W --> R{¿Regla fija?}
     R -->|sí| P([Persona del negocio])
