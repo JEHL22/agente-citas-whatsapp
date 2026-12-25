@@ -1,0 +1,82 @@
+{
+  "slug": "fisio-nube-azul",
+  "nombre": "Fisio Nube Azul | Terapia física y masajes",
+  "rubro": "fisioterapia",
+  "ciudad": "Lima",
+  "direccion": "Av. Ejemplo 123, Lima",
+  "horarios": "Lun-Vie 9am-8pm, Sáb 9am-2pm, domingos cerrado",
+  "horario_semanal": {
+    "lunes": ["09:00", "20:00"],
+    "martes": ["09:00", "20:00"],
+    "miercoles": ["09:00", "20:00"],
+    "jueves": ["09:00", "20:00"],
+    "viernes": ["09:00", "20:00"],
+    "sabado": ["09:00", "14:00"]
+  },
+  "zona_horaria": "America/Lima",
+  "fechas_bloqueadas": [
+    { "desde": "12-25", "motivo": "Navidad" },
+    { "desde": "01-01", "motivo": "Año Nuevo" },
+    { "desde": "07-28", "hasta": "07-29", "motivo": "Fiestas Patrias" }
+  ],
+  "servicios": [
+    { "nombre": "Evaluación inicial", "precio_soles": 40, "duracion_min": 30 },
+    { "nombre": "Terapia física", "precio_soles": 65, "duracion_min": 45 },
+    { "nombre": "Masaje descontracturante", "precio_soles": 55, "duracion_min": 45 },
+    { "nombre": "Masaje relajante", "precio_soles": 50, "duracion_min": 60 }
+  ],
+  "duracion_cita_min": 45,
+  "buffer_min": 10,
+  "intervalo_huecos_min": 30,
+  "anticipacion_min": 30,
+  "profesionales": [
+    { "id": "sala1", "nombre": "Sala 1", "calendar_id": "", "elegible_por_cliente": false },
+    { "id": "sala2", "nombre": "Sala 2", "calendar_id": "", "elegible_por_cliente": false }
+  ],
+  "politica_cancelacion": {
+    "horas_minimas": 2,
+    "texto": "Se puede cancelar o cambiar la cita sin costo avisando con al menos 2 horas de anticipación."
+  },
+  "faq": [
+    { "p": "¿Aceptan Yape o Plin?", "r": "Sí, aceptamos Yape, Plin y efectivo." },
+    { "p": "¿Necesito cita previa?", "r": "Sí, atendemos con cita para respetar su horario." },
+    { "p": "¿Qué ropa debo llevar?", "r": "Ropa cómoda, de preferencia deportiva." }
+  ],
+  "derivar_siempre": [
+    {
+      "motivo": "urgencia",
+      "frases": ["dolor en el pecho", "dolor de pecho", "no puedo respirar", "me falta el aire", "no puedo mover", "no siento la pierna", "no siento el brazo", "me desmaye", "se desmayo", "emergencia"],
+      "respuesta": "Lo que me cuenta debe verlo personal médico cuanto antes. Si es una emergencia, llame al 106 (SAMU) o vaya al centro de salud más cercano. Ya le avisé al encargado para que le escriba."
+    },
+    {
+      "motivo": "tema_medico",
+      "frases": ["que ejercicio", "que pastilla", "que medicamento", "que me tomo", "es grave", "diagnostico", "resonancia", "radiografia"],
+      "respuesta": "Eso lo tiene que ver el fisioterapeuta, no se lo puedo responder por aquí. Ya le avisé para que le escriba en un momento."
+    }
+  ],
+  "tono": "cercano y respetuoso, trato de usted, máximo un emoji por mensaje, respuestas cortas de WhatsApp (2 o 3 líneas)",
+  "telefono_dueno_handoff": "+51 9XX XXX XXX",
+  "plantillas": {
+    "recordatorio_24h": {
+      "nombre": "recordatorio_cita_24h",
+      "idioma": "es_PE",
+      "categoria": "utility",
+      "texto_para_aprobar_en_meta": "Hola {{1}}, le recordamos su cita en Fisio Nube Azul el {{2}}. ¿Nos confirma su asistencia?",
+      "botones_para_aprobar_en_meta": ["Confirmar", "Reprogramar", "Cancelar"]
+    },
+    "recordatorio_2h": {
+      "nombre": "recordatorio_cita_2h",
+      "idioma": "es_PE",
+      "categoria": "utility",
+      "texto_para_aprobar_en_meta": "{{1}}, su cita en Fisio Nube Azul es hoy a las {{2}}. Lo esperamos en {{3}}."
+    },
+    "aviso_handoff": {
+      "nombre": "aviso_cliente_espera",
+      "idioma": "es_PE",
+      "categoria": "utility",
+      "texto_para_aprobar_en_meta": "{{1}} necesita atención en el WhatsApp del negocio: {{2}}"
+    }
+  },
+  "reglas_extra": "No dar diagnósticos ni consejos médicos ni recomendar tratamientos por chat: para eso derivar al fisioterapeuta. No prometer resultados de recuperación ni tiempos de curación.",
+  "mensaje_bienvenida": "¡Hola! 👋 Soy el asistente virtual de Fisio Nube Azul. ¿Le ayudo con precios, horarios o una cita?"
+}

@@ -1,0 +1,29 @@
+# Secretos
+.env
+.env.*
+!.env.example
+*service-account*.json
+*.pem
+*.key
+
+# Datos de clientes: citas, teléfonos y conversaciones
+datos/*
+!datos/.gitkeep
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Editor y sistema
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
