@@ -75,7 +75,7 @@ Python 3.12 · FastAPI · SQLite · WhatsApp Cloud API (oficial de Meta) · Goog
 pytest
 ```
 
-Son 119, sin red ni claves. Meta, Google Calendar y la IA se prueban con dobles, no contra el servicio real.
+Son 128, sin red ni claves. Meta, Google Calendar y la IA se prueban con dobles, no contra el servicio real.
 
 ## Despliegue
 
