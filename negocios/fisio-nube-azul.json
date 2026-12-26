@@ -45,7 +45,21 @@
   "derivar_siempre": [
     {
       "motivo": "urgencia",
-      "frases": ["dolor en el pecho", "dolor de pecho", "no puedo respirar", "me falta el aire", "no puedo mover", "no siento la pierna", "no siento el brazo", "me desmaye", "se desmayo", "emergencia"],
+      "frases": [
+        "dolor ... pecho", "duele ... pecho", "presion en el pecho", "opresion en el pecho",
+        "no puedo respirar", "cuesta respirar", "me falta el aire", "no puedo mover ... pierna",
+        "no puedo mover ... piernas", "no puedo mover ... rodilla", "no puedo mover ... pie",
+        "no puedo mover ... pies", "no puedo mover ... brazo", "no puedo mover ... brazos",
+        "no puedo mover ... mano", "no puedo mover ... manos", "no puedo mover ... hombro",
+        "no puedo mover ... cuello", "no puedo mover ... espalda", "no puedo mover ... cuerpo",
+        "pierna ... no la puedo mover", "piernas ... no las puedo mover",
+        "rodilla ... no la puedo mover", "pie ... no lo puedo mover", "brazo ... no lo puedo mover",
+        "mano ... no la puedo mover", "cuello ... no lo puedo mover", "no siento ... pierna",
+        "no siento ... piernas", "no siento ... pie", "no siento ... pies", "no siento ... brazo",
+        "no siento ... brazos", "no siento ... mano", "no siento ... manos", "no me puedo mover",
+        "no puedo moverme", "me desmaye",
+        "se desmayo", "perdi el conocimiento", "emergencia"
+      ],
       "respuesta": "Lo que me cuenta debe verlo personal médico cuanto antes. Si es una emergencia, llame al 106 (SAMU) o vaya al centro de salud más cercano. Ya le avisé al encargado para que le escriba."
     },
     {

@@ -45,13 +45,20 @@ class Regla:
     respuesta: str
 
 
+def _aparece(frase: str, texto: str) -> bool:
+    """¿Está la frase en el texto? « ... » admite hasta 25 letras de por medio: así
+    "duele ... pecho" cubre "me duele mucho el pecho" sin escribir cada variante."""
+    partes = [re.escape(p) for p in normalizar(frase).split(" ... ")]
+    return re.search(r"\b" + r"\b.{0,25}?\b".join(partes) + r"\b", texto) is not None
+
+
 def por_regla(neg: Negocio, texto: str) -> Regla | None:
     """La regla fija que aplica a este mensaje, o None si lo atiende el modelo."""
     t = normalizar(texto)
     # Primero las del negocio: si alguien dice "no puedo respirar, quiero hablar con
     # alguien", la respuesta que importa es la de la urgencia.
     for regla in neg.derivar_siempre:
-        if any(re.search(rf"\b{re.escape(normalizar(f))}\b", t) for f in regla["frases"]):
+        if any(_aparece(f, t) for f in regla["frases"]):
             return Regla(regla["motivo"], regla["respuesta"])
     if _PIDE_PERSONA.search(t):
         return Regla("pide_persona", RESPUESTA_PIDE_PERSONA)

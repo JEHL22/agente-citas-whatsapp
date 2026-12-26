@@ -21,6 +21,12 @@ class ModeloProhibido:
     ("prefiero que me atienda alguien", "pide_persona"),
     ("no quiero hablar con un bot", "pide_persona"),
     ("Tengo DOLOR EN EL PECHO", "urgencia"),
+    ("me duele el pecho", "urgencia"),
+    ("Me duele mucho el pecho desde ayer", "urgencia"),
+    ("no siento las piernas", "urgencia"),
+    ("me golpeé la rodilla y no la puedo mover", "urgencia"),
+    ("no puedo mover bien el brazo", "urgencia"),
+    ("me caí y no me puedo mover", "urgencia"),
     ("me falta el aire, quiero hablar con alguien", "urgencia"),  # la urgencia manda
     ("¿Qué ejercicio hago para la espalda?", "tema_medico"),
 ])
@@ -34,6 +40,8 @@ def test_reglas_fijas_derivan_sin_llamar_al_modelo(neg, texto, motivo):
 @pytest.mark.parametrize("texto", [
     "Quiero una cita para otra persona", "¿Cuánto cuesta la terapia física?",
     "Tengo un dolor en la espalda, ¿tienen cita mañana?", "¿Atienden a personas mayores?",
+    "No puedo mover mi cita del jueves, ¿verdad?", "Mi cita es mañana y no la puedo mover",
+    "Me duele la rodilla, ¿tienen cita?",
 ])
 def test_no_deriva_de_mas(neg, texto):
     assert derivacion.por_regla(neg, texto) is None
